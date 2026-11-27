@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://readmeforge.natrajx.in/api/banner?text=Namaste%2C%20I%27m%20Vani%20Kamboj%20%F0%9F%99%8F&subtext=Senior%20Data%20Analyst%20%7C%20Power%20BI%20%C2%B7%20SQL%20%C2%B7%20Microsoft%20Fabric&visualStyle=minimal&bg=%23FFFFFF&textColor=%23000000&subtextColor=%23000000&border=none&borderWidth=0&width=1200&height=260"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=200&section=header&text=Vani%20Kamboj&fontSize=48&fontColor=FFFFFF&desc=Senior%20Data%20Analyst%20%7C%20Power%20BI%20%C2%B7%20SQL%20%C2%B7%20Microsoft%20Fabric&descSize=18&descAlignY=68" alt="Vani Kamboj - Senior Data Analyst | Power BI, SQL, Microsoft Fabric" width="100%"/>
 
-<br/>
+# Namaste, I'm Vani Kamboj 🙏
 
-<img src="https://komarev.com/ghpvc/?username=Vani-kamboj&label=Profile%20Views&color=0078D4&style=flat-square"/>
+### Senior Data Analyst | Power BI · SQL · Microsoft Fabric
+
+<img src="https://komarev.com/ghpvc/?username=Vani-kamboj&label=Profile%20Views&color=0078D4&style=flat-square" alt="Profile Views"/>
 
 </div>
-
-<br/>
 
 ## 👋 About Me
 
